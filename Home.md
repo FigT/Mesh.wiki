@@ -7,6 +7,8 @@ More plainly put, it's an abstraction of the CompletableFuture class/workflow fo
 
 This library was partly inspired by the 'Promise' API in [Lucko's Helper](https://github.com/lucko/helper) and [Aikar's TaskChain library](https://github.com/aikar/TaskChain). 
 
+***
+
 ## FAQ
 * <details> <summary<b>Why not just use the CompletableFuture class?</b></summary>The CompletableFuture class isn't bound to Bukkit or Minecraft's main thread, so it's rather weird when it comes to performing synchronous tasks, the sync versions of the methods are still done asynchronously (not on the main MC server thread).<br/><br/>Mesh fixes this issue as it's all bound to the BukkitScheduler under the hood, plus, I've tried to make it a (somewhat) seamless transition from using the CompletableFuture class.</details>
 * <details> <summary><b>Why use this over TaskChain or the BukkitScheduler?</b></summary>The BukkitScheduler is quite messy and weird when switching thread contexts, and such.<br/><br/>TaskChain is a designed as a task management pipeline, whereas Mesh is really an abstraction of the CompletableFuture class/workflow for Spigot</details>
