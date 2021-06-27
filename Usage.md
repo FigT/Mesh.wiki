@@ -2,6 +2,10 @@
 
 ***
 
+#### Temporary JavaDoc online: https://figt.github.io/jd/mesh/1.2.0/ 
+<br/>
+<br/>
+
 If you've made a project that uses Mesh and you want to add it here for other people to learn from, submit an issue with the link to your repository.
 
 #### 
